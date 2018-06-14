@@ -8,6 +8,8 @@ In Array there are many tpoic
 
 Write a function rotate(ar[], d, n) that rotates arr[] of size n by d elements.
 
+## Algo
+
 `leftRotate(arr[], d, n)`
 
 `start`
@@ -17,6 +19,10 @@ Write a function rotate(ar[], d, n) that rotates arr[] of size n by d elements.
     `Left rotate all elements of arr[] by one`
 
 `end`
+
+
+
+***
 
 
 
