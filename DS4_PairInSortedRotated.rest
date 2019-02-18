@@ -1,4 +1,4 @@
-package com.amresh.ds1;
+  package com.amresh.ds1;
 
 
  public class DS4_PairInSortedRotated
@@ -48,15 +48,17 @@ package com.amresh.ds1;
                 r = (r - 1 + n) % n; 
             } 
       
-    // If current pair sum is less, move to the higher sum side.then l move right becuase  this is checked sorted sub 
-   // array higher value lies right side becuase this is sorted(increasing order) subarr
+         // If current pair sum is less, move to the higher sum side.then l move right becuase  this is checked sorted sub 
+        // array higher value lies right side becuase this is sorted(increasing order) subarr
 
             else if (arr[l] + arr[r] < x) 
                 l = (l + 1) % n; 
               
             // If current pair sum  is greater, move  
-            // to the lower sum side. 
-            else// //here checked second sub array this is not sorted order (decresing order) so higher value lies left side so subtract 1 from r and add n becoze n%n ==0 so no effect
+            // to the lower sum side.here checked second sub array this is not sorted order (decresing order) so higher 
+            //value lies left side so subtract 1 from r and add n becoze n%n ==0 so no effect
+
+            else
                 r = (n + r - 1) % n; 
         } 
         
