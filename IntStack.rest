@@ -63,7 +63,7 @@ class IntStack
    public boolean isFull()
     {
 
-      return top==size-1;
+      return top==stack.length-1;
 
      }
 
