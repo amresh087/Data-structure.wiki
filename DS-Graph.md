@@ -179,6 +179,12 @@ It is pure linked list implement
 <img width="248" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/32e6a12f-8125-4f03-832b-a458eefeddae">
 
 
+### Example of Graph implementation [Answer]()
+
+<img width="177" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/dd22f656-6de4-4e18-9c76-d19621b7137d">
+
+
+
 
 
 
