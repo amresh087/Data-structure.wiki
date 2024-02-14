@@ -13,6 +13,6 @@
 * 2-D
 * Multi - D
 
-### 1-D Array Example [Answer]()
+### 1-D Array Example [Answer](https://github.com/amresh087/Data-structure/blob/master/OneDArray.java)
 
 
