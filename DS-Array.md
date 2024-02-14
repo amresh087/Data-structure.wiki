@@ -1,4 +1,4 @@
-### Array
+## Array
 
 <img width="472" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/04443c01-b0d1-4988-8c3f-8841cbcdfd46">
 
@@ -7,13 +7,13 @@
 
 > So, in array it not used some memory block which is not in the same place. Mean in case of Array wasting memory space
 
-### Type of Array
+## Type of Array
 
 * 1- D
 * 2-D
 * Multi - D
 
-### 1-D Array Example [Answer](https://github.com/amresh087/Data-structure/blob/master/OneDArray.java)
+## 1-D Array Example [Answer](https://github.com/amresh087/Data-structure/blob/master/OneDArray.java)
 
 ### Creation of element in Array
 
@@ -35,6 +35,17 @@ Suppose anyone saying you need insert new element in index of 2 then
 
 ### Deletion of element in Array [Answer](https://github.com/amresh087/Data-structure/blob/master/Deletion_OneDArray.java)
 
+## 2-D Array
+
+2-D Array is storing the data in the form of a matrix.  In memory it is not stored in the form of a matrix. It is combination of 1-D array mean first it creating one-D Array for column in this case 0 to 2
+
+Then every index it is storing another one -D array row
+
+<img width="467" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/b439b96d-d04e-4820-8161-fdbca23f9d5c">
+
+In a 2-D array, it is not mandatory. First it will store row then column it can be vice- versa in memory. That is only matrix representation so we are following only
+
+### 2-D Array example [Answer]()
 
 
 
