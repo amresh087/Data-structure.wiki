@@ -143,7 +143,42 @@ In any graph, if deleting any edge then it is become disconnected graph that edg
 
 <img width="458" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/2f8a4aad-67e6-429f-81db-4aaf00968d9b">
 
+
+
 Adjacent Matrix(Array Representation)
+
+<img width="469" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/5c96e5d0-b618-452b-8f6d-e0771b54c8a9">
+
+Now, we drawing matric check edge exit then put 1 in not then put 0 for example 
+a → a=0
+
+a → b=1
+
+a → c=1
+
+a → d=0
+
+a → e=0
+
+Here we are using 2D Array
+
+<img width="217" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/a2b4c199-b057-48d0-9d43-21c9804d0627">
+
+**Adjacent List (Representation)**
+
+<img width="417" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/1b9b3eaf-cb87-412f-82cc-60e523379926">
+
+Here we are taking one array for storing vertex and adjacent store in Linkedlist
+
+<img width="298" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/5233b830-867d-466f-b4d3-da1948da9e26">
+
+**Multi List (Representation)**
+
+It is pure linked list implement
+
+<img width="248" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/32e6a12f-8125-4f03-832b-a458eefeddae">
+
+
 
 
 
