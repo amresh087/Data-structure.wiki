@@ -33,7 +33,9 @@ In tree traversal are three types
 <img width="185" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/046b027a-3d57-40dc-8157-2776d5210e26">
 
 In-order →   5,3,15,6,10,30,9,2,8
+
 Pre-order → 10,5,3,15,6,30,2,9,8
+
 Post-order → 5,3,6,15,9,8,2,30,10
 
 Start form root node Short cut draw complete tree for node the every node traverse three times
@@ -49,7 +51,9 @@ Third time visit go to Post-order
 <img width="230" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/5e3c07b2-7a3d-4839-ac5c-6dec7f4765a8">
 
 1st visit : Pre-order → 10,15,3,5,6,30,2,9,8
+
 2nd visit : In-order →  5, 3,15,6,10,30,9,2,8
+
 3rd visit : Post-order →5,3,6,15,9,8,2,30,10
 
 ##  Example Insertion data in Tree, then display Pre-order, In-order, Post-order  [Answer](https://github.com/amresh087/Data-structure/blob/master/BinaryTreeInOrder.java)
