@@ -14,7 +14,7 @@ In tree traversal are three types
 
 **Time Complexity: O(N)**
 
-## Preorder Traversal(root →left → right)
+### Preorder Traversal(root →left → right)
 
 1. Visit the root.
 2. Traverse the left subtree, i.e., call Preorder(left->subtree)
