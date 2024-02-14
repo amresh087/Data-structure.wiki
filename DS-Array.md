@@ -31,8 +31,11 @@ Suppose anyone saying you need insert new element in index of 2 then
 
 <img width="473" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/e798b1cf-28d4-4892-9ad1-d1603c3f22fe">
 
+### Second approach program [Answer](https://github.com/amresh087/Data-structure/tree/master)
 
-### Second approach program [Answer]()
+### Deletion of element in Array [Answer](https://github.com/amresh087/Data-structure/blob/master/Deletion_OneDArray.java)
+
+
 
 
 
