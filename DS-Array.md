@@ -45,7 +45,16 @@ Then every index it is storing another one -D array row
 
 In a 2-D array, it is not mandatory. First it will store row then column it can be vice- versa in memory. That is only matrix representation so we are following only
 
-### 2-D Array example [Answer]()
+### 2-D Array example [Answer](https://github.com/amresh087/Data-structure/blob/master/TwoDArrayExample.java)
+
+<img width="362" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/fcab770f-9470-4775-8418-acc6ce78d928">
+
+
+<img width="429" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/639f0416-7ea5-41a4-9964-ffbca57d64ce">
+
+<img width="280" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/79809264-4b54-479f-958b-3e4e293a3d3c">
+
+
 
 
 
