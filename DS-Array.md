@@ -15,4 +15,24 @@
 
 ### 1-D Array Example [Answer](https://github.com/amresh087/Data-structure/blob/master/OneDArray.java)
 
+### Creation of element in Array
+
+The above example is very simple.  You have a array 
+
+<img width="470" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/74fc0ab9-c799-44ad-84e8-669f6f5943e8">
+
+Suppose anyone saying you need insert new element in index of 2 then 
+
+**one approach** we can create second array by increasing 1 size from old array
+
+<img width="487" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/8111bed6-466a-4665-b51c-c5d4b9916a46">
+
+**Second approach** you increase size existing array then shift value one by one to end side 
+
+<img width="473" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/e798b1cf-28d4-4892-9ad1-d1603c3f22fe">
+
+
+### Second approach program [Answer]()
+
+
 
