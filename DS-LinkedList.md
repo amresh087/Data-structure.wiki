@@ -23,3 +23,6 @@ Set prev and next pointers of new node
 
 ### Doubly LinkedList insertion at beginning, at end, at specific position [Answer](https://github.com/amresh087/Data-structure/blob/master/DLinkedList.java)
 
+
+### Single Circular LinkedList insertion at beginning, at end, at specific position [Answer](https://github.com/amresh087/Data-structure/blob/master/CLinkedList.java)
+
