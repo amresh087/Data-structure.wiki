@@ -179,23 +179,9 @@ It is pure linked list implement
 <img width="248" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/32e6a12f-8125-4f03-832b-a458eefeddae">
 
 
-### Example of Graph implementation Adjacent List [Answer]()
+### Example of Graph implementation [Answer]()
 
 <img width="177" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/dd22f656-6de4-4e18-9c76-d19621b7137d">
-
-**here a array for storing vertex and adjacent store in LinkedList**
-
-<img width="194" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/89b0c8fa-ecca-43b2-941c-db21ce444b43">
-
-<img width="185" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/324d67f3-709f-4f68-9733-f396f878bae1">
-
-<img width="197" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/f1cf34e3-c5df-44c4-ba79-fd4484dd07c1">
-
-<img width="167" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/82f695b9-3405-43a6-95ae-196136d02109">
-
-
-
-
 
 
 
