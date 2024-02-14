@@ -139,7 +139,11 @@ In any graph, if deleting any edge then it is become disconnected graph that edg
 <img width="167" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/b7ec97f9-dc9b-4082-b58d-2ee740f403a4">
 
 
-# Graph representation in memory	
+# Graph representation in memory 
+
+<img width="458" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/2f8a4aad-67e6-429f-81db-4aaf00968d9b">
+
+Adjacent Matrix(Array Representation)
 
 
 
