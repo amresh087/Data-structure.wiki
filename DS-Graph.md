@@ -189,6 +189,9 @@ It is pure linked list implement
 
 <img width="185" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/324d67f3-709f-4f68-9733-f396f878bae1">
 
+<img width="197" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/f1cf34e3-c5df-44c4-ba79-fd4484dd07c1">
+
+
 
 
 
