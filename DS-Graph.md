@@ -183,6 +183,26 @@ It is pure linked list implement
 
 <img width="177" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/dd22f656-6de4-4e18-9c76-d19621b7137d">
 
+		
+		|0-------------------1
+		|					   
+		|					   
+		|					   
+		|                      
+		|2-------------------3
+		
+		Enter number vertices 4
+		Enter number Edges 3
+		Enter source Edge 0
+		Enter destination Edge 1
+		[0][1]
+		Enter source Edge 0
+		Enter destination Edge 2
+		[0][1, 2]
+		Enter source Edge 2
+		Enter destination Edge 3
+		[2][0, 3]
+
 
 
 
