@@ -2,7 +2,7 @@
 
 <img width="350" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/af72317d-efc9-4f88-a026-34a7c509b3a2">
 
-### BFS (Breadth-First Search)
+## BFS (Breadth-First Search)
 
 
 In BFS, we are using Queue. Here, we will create two array
@@ -39,11 +39,11 @@ Final diagram like below
 <img width="615" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/c08d82ea-9ca0-4867-a17f-3d84c243a44b">
 
 
-**BFS (Breadth-First Search) implementation in java** [Answer]()
+### BFS (Breadth-First Search) implementation in java [Answer](https://github.com/amresh087/Data-structure/blob/master/BFSGraphImplement.java)
 
 
 
 
 
 
-### DFS (Depth-First Search) [Answer]()
+## DFS (Depth-First Search) [Answer]()
