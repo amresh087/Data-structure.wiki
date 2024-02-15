@@ -32,7 +32,7 @@ In Graph, we can start visiting from any node. If starting point is given then w
 
 <img width="478" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/b9f7f74a-86b8-48ea-9d2e-7b82724f311e">
 
-Now, same step will continuous till all node visited
+Now, same step will continuous untill queue become empty
 
 Final diagram like below
 
