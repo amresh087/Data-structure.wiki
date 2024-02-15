@@ -19,3 +19,10 @@ Edge should n-1 where n is vertex
 
 If there are some weighted graph then we need to draw spanning tree with minimum spanning weighted know Minimum spanning Tree
 
+<img width="398" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/9b536fcb-bcb0-4e0d-94cf-fd569a7695cb">
+
+**There are two way for finding minimum spinning tree**
+
+<img width="263" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/09014031-c367-42d1-a528-fe0720f0477d">
+
+
