@@ -1,3 +1,6 @@
+## Kruskal Algorithm
+
+
 <img width="511" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/942446cd-a70e-41cc-a109-9bf250aea5bb">
 
 **Step 1**
@@ -31,5 +34,12 @@ Now,we need to draw tree with minimum weight but make sure do not create cycle
 Final graph
 
 <img width="410" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/564ff6a3-98e0-4015-b01f-ede1ce7ba023">
+
+## DrawBack of Kruskal Algorithm
+
+It is not apply in directed graph. If there are no cycle exist. But it is detected cycle. Hence it is not apply on directed graph
+
+<img width="293" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/674449ef-cfde-42b3-b02a-72ef24fd3b8d">
+
 
 
