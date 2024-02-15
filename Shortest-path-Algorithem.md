@@ -4,4 +4,7 @@
 
 **Finding shortest path we have two algo**
 
+1. Dijkstra shortest path algo
+2. Floyd warshall shortest path algo
+
 
