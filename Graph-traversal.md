@@ -55,4 +55,4 @@ Mostly every thing is same as BFS here we are using stack then we need to perfor
 
 
 
-### DFS (Depth-First Search) implementation in java [Answer]()
+### DFS (Depth-First Search) implementation in java [Answer](https://github.com/amresh087/Data-structure/blob/master/DFSGraphImplement.java)
