@@ -46,4 +46,10 @@ Final diagram like below
 
 
 
-## DFS (Depth-First Search) [Answer]()
+## DFS (Depth-First Search) 
+
+<img width="488" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/d03f8aa0-d1b9-4626-a035-c0d30070ecee">
+
+
+
+
