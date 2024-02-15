@@ -28,6 +28,8 @@ If there are some weighted graph then we need to draw spanning tree with minimum
 
 ### Kruskal Algorithm for Minimum Spanning Tree [Answer](https://github.com/amresh087/Data-structure/wiki/Kruskal-Algorithm)
 
+### Prims Algorithm for Minimum Spanning Tree [Answer](https://github.com/amresh087/Data-structure/wiki/Prime%E2%80%90Algorithm)
+
 
 
 
