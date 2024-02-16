@@ -38,5 +38,11 @@ We can also maintain pie matrix for parent mean which node we are use as parent 
 <img width="522" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/365d18ea-726a-4ddf-a8c1-2a5d59305603">
 
 
+## Algo
+
+<img width="514" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/55c31aae-a8d9-46f6-b41a-c9bca92aa897">
+
+
+
 
 
