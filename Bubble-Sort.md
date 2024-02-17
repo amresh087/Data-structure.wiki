@@ -18,8 +18,9 @@ In this sorting, we are each element comparing with its adjacent and if first el
      5. exit
 
 ### Time Complexity
-
-
+       f(n)=(n-1)+(n-2)+(n-3)+............+(n-k)+3+2+1
+       f(n)=n(n-1)/2
+       f(n)=O(n2)
 
    
 
