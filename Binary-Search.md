@@ -46,6 +46,6 @@ All above term is denoted array index
 
 
 
-### Implement Binary Search in java [Answer](https://github.com/amresh087/Data-structure/blob/master/BinarySearch.java)
+### Implementation of Binary Search in java [Answer](https://github.com/amresh087/Data-structure/blob/master/BinarySearch.java)
 
  
