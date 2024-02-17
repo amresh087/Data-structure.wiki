@@ -30,6 +30,19 @@ All above term is denoted array index
 
 **Sealing Function** -> mean it will upper value 5.5 lower value =6
 
+### Algo of Binary Search
+
+**Step 1**  mid=(beg + end)/2
+
+**Step 2** if a[mid]==item return 
+
+**Step 3** if item > a[mid] then beg=mid+1 go to step 1
+
+**Step 4** if item < a[mid] then end=mid-1 go to step 1
+
+### Time complexity Explanation 
+
+<img width="295" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/9e6fa1bb-6008-4a0d-bcf8-db4f7145f7ae">
 
 
 
