@@ -11,7 +11,7 @@ Best Time Complexity O(1) -->   when item is present in first index of array
 Average Time Complexity O(1)
 
 
-### Linear Search implementation in java [Answer]()
+### Linear Search implementation in java [Answer](https://github.com/amresh087/Data-structure/blob/master/LinearSearch.java)
  
 
 
