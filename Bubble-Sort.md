@@ -1,1 +1,26 @@
-h
+### Bubble Sort
+
+In this sorting, we are each element comparing with its adjacent and if first element is greater than second element then swap
+
+     The number of pass equal n-1
+     First pass highest greater value reach in last
+     Second pass second greater value reach in second last
+     Third pass thirds greater value reach in third last
+
+### Algo
+
+     bubble(data, N)
+     1. Repeat step 2 and 3 for k=1 to N-1
+     2. Set ptr=1
+     3. repeat while ptr<=N-K
+     4.    a. if data[ptr]> data[ptr+1] then interchange data
+         b. ptr=ptr+1
+     5. exit
+
+### Time Complexity
+
+
+
+   
+
+
