@@ -29,6 +29,9 @@ In this sorting, we are each element comparing with its adjacent and if first el
 
 ### Bubble sort java implementation [Answer](https://github.com/amresh087/Data-structure/blob/master/BubbleSort.java)
 
+
+### Note- if you have large data then bubble sort is not good
+
    
 
 
