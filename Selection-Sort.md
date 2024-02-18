@@ -26,6 +26,6 @@ In best case as well as worst case O(n square)
 
 **Best case** -> when data is in ascending order
 
-### Note- if you have large data then selection sort is not good
+### Note- if you have large data then selection sort is not good. We can apply it if less data
 
 ### Implementation of interstation in java [Answer](https://github.com/amresh087/Data-structure/blob/master/SelectionSort.java)
