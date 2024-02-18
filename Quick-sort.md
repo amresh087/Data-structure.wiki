@@ -75,7 +75,7 @@ swap(a[p], pivotal )
 
 **Average case:**  when data is ascending and you and you are selected highest value as pivot element **O(nlogn)**
 
-**Worst case:**   when data is descending order and you are selected minimum value as pivot
+**Worst case:**   when data is descending order and you are selected minimum value as pivot **O(n2)**
       
      
 
