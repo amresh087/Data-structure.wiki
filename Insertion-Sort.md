@@ -41,4 +41,7 @@
 ## Implementation of Insertion sort [Answer](https://github.com/amresh087/Data-structure/blob/master/InsertionSort.java)
 
 
+## Note -> compare to bubble sort and selection sort much better
+
+
 
