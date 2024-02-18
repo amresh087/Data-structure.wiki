@@ -24,5 +24,8 @@
 
 In best case as well as worst case O(n square)
 
+**Worst case** -> when data is in descending order 
+
+**Best case** -> when data is in ascending order
 
 ### Note- if you have large data then selection sort is not good
