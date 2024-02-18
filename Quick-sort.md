@@ -69,6 +69,19 @@ swap(a[p], pivotal )
 
 **Note: while you completed first iteration then pivotal value is reach on correct position in final sorted array** 
 
+### Time Complexity
+
+**Best case:**  when you select median element as pivot element **Theta(nlogn)**
+
+**Average case:**  when data is ascending and you and you are selected highest value as pivot element **O(nlogn)**
+
+**Worst case:**   when data is descending order and you are selected minimum value as pivot
+      
+     
+
+
+
+
 ###  Implementation of Quick Sort in java [Answer](https://github.com/amresh087/Data-structure/blob/master/QuickSort.java)
 
 
