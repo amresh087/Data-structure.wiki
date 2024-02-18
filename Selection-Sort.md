@@ -12,3 +12,15 @@
           .
 
 ### Implementation of interstation in java [Answer](https://github.com/amresh087/Data-structure/blob/master/SelectionSort.java)
+
+### Time Complexity
+        
+        pass 1 total comparison n-1 , pass 2 total comparison n-2, pass 3 total comparison n-3  
+
+
+       f(n)=(n-1)+(n-2)+(n-3)+............+(n-k)+3+2+1
+       f(n)=n(n-1)/2
+       f(n)=O(n2)
+
+
+### Note- if you have large data then selection sort is not good
