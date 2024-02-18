@@ -1,6 +1,6 @@
 ## Insertion Sort
 
-<img width="520" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/bbd8ebf2-79e8-4551-b5bd-56cb812b1fde">
+<img width="505" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/065d9a3f-c220-47c5-a722-be631204cdb5">
 
 
        1. In Insertion Sort, first we are pick smallest number from unsorted array then swap it 
