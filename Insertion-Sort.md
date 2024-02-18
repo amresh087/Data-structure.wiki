@@ -30,6 +30,10 @@
  Because only iteration happened by outer loop but not  comparison condition will fail mean while loop not iterating
 
  **Worst case and Average case:**  when data in decreasing order **O(n2)**
+      
+      f(n)=  1+2+3+4.......(n-1)
+      f(n)=n(n-1)/2
+      f(n)=O(n2)
 
  Because iteration happened by outer loop but comparison condition will pass mean while loop will iterating
 
