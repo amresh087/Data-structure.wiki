@@ -23,6 +23,17 @@
        temp= a[j+1]
 
 
+### Time Complexity
+
+**Best case:**  when data is already sorted order mean sorted and increasing order **O(n)**
+
+ Because only iteration happened by outer loop but not  comparison condition will fail mean while loop not iterating
+
+ **Worst case and Average case:**  when data in decreasing order **O(n2)**
+
+ Because iteration happened by outer loop but comparison condition will pass mean while loop will iterating
+
+
 ## Implementation of Insertion sort [Answer](https://github.com/amresh087/Data-structure/blob/master/InsertionSort.java)
 
 
