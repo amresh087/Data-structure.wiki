@@ -22,5 +22,7 @@
        f(n)=n(n-1)/2
        f(n)=O(n2)
 
+In best case as well as worst case O(n square)
+
 
 ### Note- if you have large data then selection sort is not good
