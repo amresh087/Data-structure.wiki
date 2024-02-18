@@ -32,6 +32,51 @@ swap(a[p], pivotal )
 
 ### Algo
 
+     Quick sort(A, start, end){
+        if(start<end){
+          pindex=partition(A, start, end);
+          Quick sort(A, start, pindex-1)  
+          Quick sort(A, pindex+1, end)  
+        }
+
+     }
+
+     partition(A, start, end){
+         pivot = A[end]
+         pindex= start
+        for i=start to end-1
+         {
+            if (A[i]<=pivot){
+               swap(A[i],A[pindex])
+                pindex++
+             }
+
+           swap(A[pindex], pivital)
+
+         }
+        return pindex;
+     }
+
+
+<img width="251" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/410a1d32-e2b4-42a8-b7c4-2b1c3ea46e6f">
+
+**Explanation**
+
+        firstly when apply quick sort then we will get pindex. then we divide array in two sub array
+        Left side array become from pindex mean star to end=pindex-1
+        Right side array become from pindex mean star=pindex+1 to end
+
+
+**Note: while you completed first iteration then pivotal value is reach on correct position in final sorted array** 
+
+
+
+
+
+
+
+
+
 
 
 
