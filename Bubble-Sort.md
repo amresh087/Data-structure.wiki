@@ -26,11 +26,18 @@ In this sorting, we are each element comparing with its adjacent and if first el
        f(n)=n(n-1)/2
        f(n)=O(n2)
 
+In best case as well as worst case O(n square)
+
+**Worst case** -> when data is in descending order 
+
+**Best case** -> when data is in ascending order
+
+### Note- if you have large data then selection sort is not good
+
 
 ### Bubble sort java implementation [Answer](https://github.com/amresh087/Data-structure/blob/master/BubbleSort.java)
 
 
-### Note- if you have large data then bubble sort is not good
 
    
 
