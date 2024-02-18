@@ -69,6 +69,8 @@ swap(a[p], pivotal )
 
 **Note: while you completed first iteration then pivotal value is reach on correct position in final sorted array** 
 
+###  Implementation of Quick Sort in java [Answer](https://github.com/amresh087/Data-structure/blob/master/QuickSort.java)
+
 
 
 
