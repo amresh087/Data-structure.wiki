@@ -94,7 +94,23 @@ So we need to add write below code
 
 
 
+### Time Complexity
 
+Here, we going to find time Complexity. In this algo there are three method
+
+1. **mergeSort( arr,start,mid)** : this method is apply on left_array mean half array so for this method time Complexity **n/2**
+2. **mergeSort( arr,mid+1,end)** : this method is apply on right_array mean half array so for this method time Complexity **n/2**
+3. **merge(arr,start,mid,end)**  : this method is apply on full array for this method time Complexity **n**
+
+Now, combined T(n), T(n/2), T(n/2) then it will become O(nlog n)
+
+
+
+**Best case:**  **O(nlogn)**
+
+**Average case:**  **O(nlogn)**
+
+**Worst case:**  **O(nlogn)**
 
 
 
