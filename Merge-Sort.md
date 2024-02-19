@@ -51,7 +51,7 @@ Same like all data will sort
 <img width="617" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/54ba83f1-b3f3-4625-9865-0d5ea27f24c8">
 
 
-### Implementation of Merge Sort in java? [Answer]()
+### Explanation of code 
 
 <img width="593" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/31906410-6718-423e-8e74-6dd68b7f6520">
 
@@ -111,6 +111,10 @@ Now, combined T(n), T(n/2), T(n/2) then it will become O(nlog n)
 **Average case:**  **O(nlogn)**
 
 **Worst case:**  **O(nlogn)**
+
+
+
+### Implementation of Merge Sort in java? [Answer](https://github.com/amresh087/Data-structure/blob/master/MergeSort.java)
 
 
 
