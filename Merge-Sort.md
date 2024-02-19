@@ -51,6 +51,48 @@ Same like all data will sort
 <img width="617" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/54ba83f1-b3f3-4625-9865-0d5ea27f24c8">
 
 
+### Implementation of Merge Sort in java? [Answer]()
+
+<img width="593" alt="image" src="https://github.com/amresh087/Data-structure/assets/14867564/31906410-6718-423e-8e74-6dd68b7f6520">
+
+
+While implement logic for merge method then we are comparing left array element with right array element. In both which is lesser put it k array
+
+     if(left_array[i]<=right_array[j])
+     {
+        arr[k]=left_array[i];
+        k++;
+        i++
+     }else
+      {
+        arr[k]=right_array[j];
+        k++;
+        j++
+      }
+
+IN above code there is one situation come where either i is reach end of left_array but j is not reach end of right_array or j is reach end of right_array but i is not reach end of left_array.
+
+That time we have one element or more are remaining to compassion in left array with right array but right array there are no element present for comparison vice-versa
+
+
+So we need to add write below code
+
+      while(i<l)
+       {
+          arr[k]=left_array[i];
+          i++;
+          k++;
+       }
+
+       while(j<r)
+       {
+         arr[k]=right_array[j];
+         j++;
+         k++;
+       }
+
+
+
 
 
 
